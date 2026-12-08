@@ -115,7 +115,7 @@ mark.todo {
 .hero-img figcaption { position: absolute; left: 12px; right: 12px; bottom: 12px; font-size: 13px; }
 
 .proof { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--white); }
-.proof ul { list-style: none; margin: 0; padding: 16px 0; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: center; font-size: 15px; font-weight: 600; }
+.proof ul { list-style: none; margin: 0 auto; padding: 16px var(--pad); display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: center; font-size: 15px; font-weight: 600; }
 
 /* Sektioner */
 section.block { padding: 72px 0; }
@@ -147,6 +147,10 @@ section.block.dark .muted { color: #cfc6ba; }
 }
 
 .price-grid { display: grid; gap: 16px; margin-top: 32px; }
+.value-grid { display: grid; gap: 16px; margin-top: 32px; }
+.value-card { background: var(--sand-soft); border-radius: var(--radius); padding: 24px; }
+.value-card h3 { font-size: 19px; margin: 0 0 8px; }
+.value-card p { margin: 0; color: var(--ink-2); }
 .price-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
 .price-card .big { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 6px; }
 .price-card p { margin: 0; color: var(--ink-2); }
@@ -271,6 +275,7 @@ footer a { margin-right: 16px; }
   .hero { padding: 64px 0 72px; }
   .hero .wrap { grid-template-columns: 1fr 1fr; gap: 56px; }
   .price-grid { grid-template-columns: repeat(3, 1fr); }
+  .value-grid { grid-template-columns: repeat(2, 1fr); }
   .two-col { grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
   .compare { grid-template-columns: 1fr 1fr; gap: 24px; }
   .form-wrap { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: start; }
