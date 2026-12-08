@@ -14,7 +14,7 @@
 var SHEET_NAME = "Landingsside";
 var COLUMNS = [
   "tidspunkt", "kilde", "side", "navn", "telefon", "postnummer",
-  "hvornaar", "hvem", "delbetaling",
+  "hvornaar", "hvem",
   "utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term",
   "samtykke_marketing", "event_id", "side_url", "status"
 ];

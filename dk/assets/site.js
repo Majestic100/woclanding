@@ -143,7 +143,6 @@
   var messages = {
     timing: "Vælg, hvornår du gerne vil have en stol.",
     user: "Vælg, hvem der skal bruge stolen.",
-    financing: "Vælg ja eller nej.",
     name: "Skriv dit navn.",
     phone: "Skriv et dansk telefonnummer med 8 cifre.",
     zip: "Skriv et postnummer med 4 cifre."
@@ -159,7 +158,7 @@
   function validate(data) {
     var ok = true;
     var firstBad = null;
-    ["timing", "user", "financing"].forEach(function (k) {
+    ["timing", "user"].forEach(function (k) {
       if (!data[k]) { setError(k, messages[k]); ok = false; firstBad = firstBad || k; } else setError(k, "");
     });
     if (!data.name || data.name.trim().length < 2) { setError("name", messages.name); ok = false; firstBad = firstBad || "name"; } else setError("name", "");
@@ -206,7 +205,6 @@
     var payload = {
       timing: data.timing,
       user: data.user,
-      financing: data.financing,
       name: data.name,
       phone: normalizePhone(data.phone),
       zip: data.zip,

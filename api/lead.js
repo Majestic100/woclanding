@@ -14,7 +14,6 @@ const crypto = require("crypto");
 
 const TIMING = ["inden-for-1-maaned", "inden-for-3-maaneder", "bare-nysgerrig"];
 const USER = ["mig-selv", "os-to", "en-anden-i-familien"];
-const FINANCING = ["ja", "nej"];
 
 function sha256(value) {
   return crypto.createHash("sha256").update(String(value).trim().toLowerCase()).digest("hex");
@@ -54,7 +53,6 @@ function validate(body) {
   const name = clean(body.name, 80);
   if (!TIMING.includes(body.timing)) errors.push("timing");
   if (!USER.includes(body.user)) errors.push("user");
-  if (!FINANCING.includes(body.financing)) errors.push("financing");
   if (name.length < 2) errors.push("name");
   if (!/^\d{8}$/.test(phone)) errors.push("phone");
   if (!/^\d{4}$/.test(zip)) errors.push("zip");
@@ -167,7 +165,6 @@ module.exports = async function handler(req, res) {
     postnummer: zip,
     hvornaar: body.timing,
     hvem: body.user,
-    delbetaling: body.financing,
     utm_source: clean(attr.utm_source),
     utm_medium: clean(attr.utm_medium),
     utm_campaign: clean(attr.utm_campaign),
