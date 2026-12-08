@@ -156,6 +156,11 @@ section.block.alt { background: var(--sand-soft); }
 .included { margin: 28px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
 .included li { padding-left: 28px; position: relative; }
 .included li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 14px; height: 2px; background: var(--gold); }
+.quote { margin: 36px 0 0; padding: 24px; background: var(--white); border-radius: var(--radius); border-left: 4px solid var(--gold); }
+.quote blockquote { margin: 0; }
+.quote blockquote p { margin: 0; font-size: 20px; line-height: 1.45; font-weight: 600; }
+.quote figcaption { margin-top: 12px; color: var(--ink-2); font-size: 15px; }
+.proof a { color: inherit; }
 
 .credit {
   margin-top: 28px;
