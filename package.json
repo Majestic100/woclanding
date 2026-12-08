@@ -1,0 +1,6 @@
+{
+  "name": "woclanding",
+  "private": true,
+  "description": "Landingssider til World of Comfort. Statiske sider pr. marked og en serverfunktion til leads.",
+  "engines": { "node": ">=20" }
+}
